@@ -1,3 +1,7 @@
 The first file
 Edited
+<<<<<<< HEAD
 Local Edited
+=======
+Git Edited
+>>>>>>> 87b13897a4e0c6ee56b6eb2e592b7dae55c0cffd
