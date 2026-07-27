@@ -3,9 +3,8 @@ Edited
 Local Edited
 Git Edited
 
-<<<<<<< HEAD
+
 local B update
 local B update more
-=======
 Local A updte
->>>>>>> bd9fe57da795f8d42917211fca1cef7b9a4fa85b
+
